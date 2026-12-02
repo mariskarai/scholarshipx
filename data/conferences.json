@@ -113,7 +113,7 @@
     "when": "2027 CCNC (confirm on site)",
     "location": "See official site",
     "section": "Computing & Open Source",
-    "status": "OPEN",
+    "status": "CLOSING_SOON",
     "tags": [
       "Undergrad",
       "Networking"
@@ -344,7 +344,7 @@
     "when": "Each USENIX conference posts its own window",
     "location": "Varies",
     "section": "Computing & Open Source",
-    "status": "OPENS_SOON",
+    "status": "OPEN",
     "tags": [
       "Undergrad",
       "Security",
@@ -422,7 +422,7 @@
     "when": "Nov 15–20, 2026",
     "location": "Chicago, IL",
     "section": "Computing & Open Source",
-    "status": "OPENS_SOON",
+    "status": "EXPIRED",
     "tags": [
       "Undergrad",
       "HPC"
@@ -523,7 +523,7 @@
     "when": "2027 dates TBA",
     "location": "See official site",
     "section": "Computing & Open Source",
-    "status": "OPENS_SOON",
+    "status": "OPEN",
     "tags": [
       "Undergrad",
       "Graphics"
@@ -704,7 +704,7 @@
     "when": "Mar 21–25, 2027",
     "location": "New Orleans, LA",
     "section": "Sciences & Research",
-    "status": "OPEN",
+    "status": "CLOSING_SOON",
     "tags": [
       "Undergrad",
       "Chemistry",

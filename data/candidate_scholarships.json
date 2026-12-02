@@ -82,6 +82,34 @@
     "rejection_reason": null
   },
   {
+    "name": "University Women's Club Scholarship Undergraduate",
+    "amount": null,
+    "amount_display": "Unknown",
+    "website": "https://ku.academicworks.com/opportunities/49084",
+    "deadline": "2027-01-08",
+    "source_url": "https://ku.academicworks.com/opportunities/49084",
+    "source_name": "ku.academicworks.com",
+    "candidate_type": "individual_scholarship",
+    "match_status": "possible_match",
+    "fit_score": 0.62,
+    "match_lanes": [
+      "women in tech / STEM",
+      "Kansas / KU / Kansas City",
+      "undergraduate"
+    ],
+    "evidence_snippet": "Varies University Women's Club Scholarship Undergraduate This fund shall be used to provide scholarships for Undergraduate at the... Deadline 01/08/2027",
+    "eligibility_summary": "",
+    "uncertainties": [
+      "amount should be confirmed on the official page",
+      "eligibility details are sparse"
+    ],
+    "official_page_verified": true,
+    "deadline_verified": true,
+    "amount_verified": false,
+    "eligibility_verified": false,
+    "rejection_reason": null
+  },
+  {
     "name": "Ward Allen Scholarship",
     "amount": 1000,
     "amount_display": "$1,000",
