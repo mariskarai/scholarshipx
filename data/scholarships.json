@@ -1187,5 +1187,32 @@
     "source": "ku.academicworks.com",
     "expected_open": null,
     "listing_url": ""
+  },
+  {
+    "id": "the-jack-lockton-scholarship",
+    "name": "The Jack Lockton Scholarship",
+    "organization": "ku.academicworks.com",
+    "official_url": "https://ku.academicworks.com/opportunities/49676",
+    "amount": "$0",
+    "amount_value": 0,
+    "deadline": null,
+    "deadline_display": "Check site",
+    "section": "General Undergraduate",
+    "status": "OPEN",
+    "tags": [
+      "Undergrad"
+    ],
+    "eligibility": [],
+    "major_requirements": "None stated",
+    "academic_level": "Undergraduate",
+    "min_gpa": "None stated",
+    "citizenship": "None stated",
+    "essay_required": "Unknown",
+    "other_requirements": [],
+    "notes": "$0.00 The Jack Lockton Scholarship The Jack Lockton Certificate in Insurance and Risk Management is pleased... Deadline 12/31/2026",
+    "date_found": "2026-12-04",
+    "source": "ku.academicworks.com",
+    "expected_open": null,
+    "listing_url": ""
   }
 ]
