@@ -113,7 +113,7 @@
     "when": "2027 CCNC (confirm on site)",
     "location": "See official site",
     "section": "Computing & Open Source",
-    "status": "CLOSING_SOON",
+    "status": "GRANT_CLOSED",
     "tags": [
       "Undergrad",
       "Networking"
@@ -704,7 +704,7 @@
     "when": "Mar 21–25, 2027",
     "location": "New Orleans, LA",
     "section": "Sciences & Research",
-    "status": "CLOSING_SOON",
+    "status": "GRANT_CLOSED",
     "tags": [
       "Undergrad",
       "Chemistry",
